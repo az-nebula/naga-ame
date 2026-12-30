@@ -1,0 +1,1 @@
+import{c as e,i,l as r,n,o,t}from"./index-B5GXPo95.js";var a={class:`container`},s=n(Object.assign({name:`Article`,methods:{}},{setup(n){return e(t),(e,n)=>(r(),o(`div`,a,[...n[0]||=[i(`h1`,null,`404`,-1),i(`p`,null,`お探しページは蒸発したか、存在しない記憶の可能性がございます。`,-1),i(`a`,{href:`/naga-ame/#/`},`戻る`,-1)]]))}}),[[`__scopeId`,`data-v-8066223f`]]);export{s as default};
